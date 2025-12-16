@@ -1,0 +1,36 @@
+C:\Users\1\OneDrive\Рабочий стол\lab4\DriveAheadBossRush #3\obj\Debug\DriveAheadBossRush.csproj.AssemblyReference.cache
+C:\Users\1\OneDrive\Рабочий стол\lab4\DriveAheadBossRush #3\obj\Debug\DriveAheadBossRush.csproj.CoreCompileInputs.cache
+C:\Users\1\OneDrive\Рабочий стол\lab4\DriveAheadBossRush #3\bin\Debug\DriveAheadBossRush.exe
+C:\Users\1\OneDrive\Рабочий стол\lab4\DriveAheadBossRush #3\bin\Debug\DriveAheadBossRush.pdb
+C:\Users\1\OneDrive\Рабочий стол\lab4\DriveAheadBossRush #3\obj\Debug\DriveAheadBossRush.exe
+C:\Users\1\OneDrive\Рабочий стол\lab4\DriveAheadBossRush #3\obj\Debug\DriveAheadBossRush.pdb
+C:\Users\1\OneDrive\Рабочий стол\DriveAheadBossRush #3\bin\Debug\DriveAheadBossRush.exe
+C:\Users\1\OneDrive\Рабочий стол\DriveAheadBossRush #3\bin\Debug\DriveAheadBossRush.pdb
+C:\Users\1\OneDrive\Рабочий стол\DriveAheadBossRush #3\obj\Debug\DriveAheadBossRush.csproj.AssemblyReference.cache
+C:\Users\1\OneDrive\Рабочий стол\DriveAheadBossRush #3\obj\Debug\DriveAheadBossRush.csproj.CoreCompileInputs.cache
+C:\Users\1\OneDrive\Рабочий стол\DriveAheadBossRush #3\obj\Debug\DriveAheadBossRush.exe
+C:\Users\1\OneDrive\Рабочий стол\DriveAheadBossRush #3\obj\Debug\DriveAheadBossRush.pdb
+C:\Users\1\OneDrive\Рабочий стол\Почти, трудно пробить броню\bin\Debug\DriveAheadBossRush.exe
+C:\Users\1\OneDrive\Рабочий стол\Почти, трудно пробить броню\bin\Debug\DriveAheadBossRush.pdb
+C:\Users\1\OneDrive\Рабочий стол\Почти, трудно пробить броню\obj\Debug\DriveAheadBossRush.csproj.AssemblyReference.cache
+C:\Users\1\OneDrive\Рабочий стол\Почти, трудно пробить броню\obj\Debug\DriveAheadBossRush.csproj.CoreCompileInputs.cache
+C:\Users\1\OneDrive\Рабочий стол\Почти, трудно пробить броню\obj\Debug\DriveAheadBossRush.exe
+C:\Users\1\OneDrive\Рабочий стол\Почти, трудно пробить броню\obj\Debug\DriveAheadBossRush.pdb
+C:\Users\1\OneDrive\Рабочий стол\lab4\Пробивается, но не могу убить\bin\Debug\DriveAheadBossRush.exe
+C:\Users\1\OneDrive\Рабочий стол\lab4\Пробивается, но не могу убить\bin\Debug\DriveAheadBossRush.pdb
+C:\Users\1\OneDrive\Рабочий стол\lab4\Пробивается, но не могу убить\obj\Debug\DriveAheadBossRush.csproj.AssemblyReference.cache
+C:\Users\1\OneDrive\Рабочий стол\lab4\Пробивается, но не могу убить\obj\Debug\DriveAheadBossRush.csproj.CoreCompileInputs.cache
+C:\Users\1\OneDrive\Рабочий стол\lab4\Пробивается, но не могу убить\obj\Debug\DriveAheadBossRush.exe
+C:\Users\1\OneDrive\Рабочий стол\lab4\Пробивается, но не могу убить\obj\Debug\DriveAheadBossRush.pdb
+C:\Users\1\OneDrive\Рабочий стол\Без лавы\bin\Debug\DriveAheadBossRush.exe
+C:\Users\1\OneDrive\Рабочий стол\Без лавы\bin\Debug\DriveAheadBossRush.pdb
+C:\Users\1\OneDrive\Рабочий стол\Без лавы\obj\Debug\DriveAheadBossRush.csproj.AssemblyReference.cache
+C:\Users\1\OneDrive\Рабочий стол\Без лавы\obj\Debug\DriveAheadBossRush.csproj.CoreCompileInputs.cache
+C:\Users\1\OneDrive\Рабочий стол\Без лавы\obj\Debug\DriveAheadBossRush.exe
+C:\Users\1\OneDrive\Рабочий стол\Без лавы\obj\Debug\DriveAheadBossRush.pdb
+C:\Users\1\OneDrive\Рабочий стол\ЧЕРНОВИК\bin\Debug\DriveAheadBossRush.exe
+C:\Users\1\OneDrive\Рабочий стол\ЧЕРНОВИК\bin\Debug\DriveAheadBossRush.pdb
+C:\Users\1\OneDrive\Рабочий стол\ЧЕРНОВИК\obj\Debug\DriveAheadBossRush.csproj.AssemblyReference.cache
+C:\Users\1\OneDrive\Рабочий стол\ЧЕРНОВИК\obj\Debug\DriveAheadBossRush.csproj.CoreCompileInputs.cache
+C:\Users\1\OneDrive\Рабочий стол\ЧЕРНОВИК\obj\Debug\DriveAheadBossRush.exe
+C:\Users\1\OneDrive\Рабочий стол\ЧЕРНОВИК\obj\Debug\DriveAheadBossRush.pdb

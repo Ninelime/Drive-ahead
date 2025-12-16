@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{2E3D3B6C-1BB9-4B08-B6C0-49B8A76C6D1F}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>DriveAheadBossRush</RootNamespace>
+    <AssemblyName>DriveAheadBossRush</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <LangVersion>7.3</LangVersion>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Gameplay\Projectiles\Meteor.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="GameForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Game.cs" />
+    <Compile Include="GameState.cs" />
+    <Compile Include="Core\Vec2.cs" />
+    <Compile Include="Core\Math2D.cs" />
+    <Compile Include="Core\Rng.cs" />
+    <Compile Include="Core\Colors.cs" />
+    <Compile Include="Core\DrawUtil.cs" />
+    <Compile Include="Core\Input.cs" />
+    <Compile Include="Core\Camera2D.cs" />
+    <Compile Include="Persistence\SaveData.cs" />
+    <Compile Include="Persistence\SaveSystem.cs" />
+    <Compile Include="Gameplay\Arena.cs" />
+    <Compile Include="Gameplay\Car.cs" />
+    <Compile Include="Gameplay\PlayerCar.cs" />
+    <Compile Include="Gameplay\BossCar.cs" />
+    <Compile Include="Gameplay\NPC.cs" />
+    <Compile Include="Gameplay\Particles\Particle.cs" />
+    <Compile Include="Gameplay\Projectiles\Projectile.cs" />
+    <Compile Include="Gameplay\Projectiles\Mine.cs" />
+    <Compile Include="Gameplay\Upgrades\UpgradeCatalog.cs" />
+    <Compile Include="UI\MenuScreen.cs" />
+    <Compile Include="UI\BossSelectScreen.cs" />
+    <Compile Include="UI\GarageScreen.cs" />
+    <Compile Include="UI\GameOverScreen.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
